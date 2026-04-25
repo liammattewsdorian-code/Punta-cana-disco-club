@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Producción
+dist/
+dist-ssr/
+*.local
+
+# Datos Sensibles (API Keys, etc)
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+thumbs.db
